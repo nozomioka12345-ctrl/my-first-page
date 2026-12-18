@@ -30,7 +30,7 @@ let count = 0;
 const messages = [
   "いいね！その調子",
   "2回目！世界的に流行るゲームへの一歩",
-  "3回目！もう止まらない"
+  "3回目！もう止まらないハッピーターン！！"
 ];
 
 document.getElementById("countButton").addEventListener("click", function() {
@@ -39,6 +39,32 @@ document.getElementById("countButton").addEventListener("click", function() {
   document.getElementById("message").textContent =
     count + "回押しました：" + text;
 });
+</script>
+<h2>Day 3：じゃんけん</h2>
+<p id="jankenResult">グー・チョキ・パーのどれかを押してね</p>
+<button onclick="playJanken('グー')">グー</button>
+<button onclick="playJanken('チョキ')">チョキ</button>
+<button onclick="playJanken('パー')">パー</button>
+
+<script>
+function playJanken(myHand) {
+  const hands = ["グー", "チョキ", "パー"];
+  const cpuHand = hands[Math.floor(Math.random() * 3)];
+  let result = "";
+  if (myHand === cpuHand) {
+    result = "あいこ";
+  } else if (
+    (myHand === "グー" && cpuHand === "チョキ") ||
+    (myHand === "チョキ" && cpuHand === "パー") ||
+    (myHand === "パー" && cpuHand === "グー")
+  ) {
+    result = "勝ち！";
+  } else {
+    result = "負け";
+  }
+  document.getElementById("jankenResult").textContent =
+    "あなた：" + myHand + " / 相手：" + cpuHand + " → " + result;
+}
 </script>
 </body>
 </html>
