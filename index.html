@@ -21,5 +21,24 @@ body { font-family: sans-serif; margin: 40px; background: #e8f7ee;}
 </ul>
 <p>目標：学生のうちに企業で開発の仕事をすること。</p>
 </div>
+  <h2>Day 2：ボタンを押してみよう</h2>
+<p id="message">まだ押していません</p>
+<button id="countButton">押してね</button>
+
+<script>
+let count = 0;
+const messages = [
+  "いいね！その調子",
+  "2回目！世界的に流行るゲームへの一歩",
+  "3回目！もう止まらない"
+];
+
+document.getElementById("countButton").addEventListener("click", function() {
+  count = count + 1;
+  const text = messages[(count - 1) % messages.length];
+  document.getElementById("message").textContent =
+    count + "回押しました：" + text;
+});
+</script>
 </body>
 </html>
