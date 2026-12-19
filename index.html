@@ -67,6 +67,7 @@ document.getElementById("countButton").addEventListener("click", function() {
         winCount = winCount + 1;
   } else {
     result = "負け";
+        loseCount = loseCount + 1;
   }
   document.getElementById("jankenResult").textContent =
     "あなた：" + myHand + " / 相手：" + cpuHand + " → " + result;
