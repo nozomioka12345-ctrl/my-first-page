@@ -52,11 +52,10 @@ document.getElementById("countButton").addEventListener("click", function() {
 <button onclick="playJanken('グー')">グー</button>
 <button onclick="playJanken('チョキ')">チョキ</button>
 <button onclick="playJanken('パー')">パー</button>
-
 <script>
   let winCount = 0;
-  let loseCount = 0;
-  let drawCount = 0;
+let loseCount = 0;
+let drawCount = 0;
   function playJanken(myHand) {
   const hands = ["グー", "チョキ", "パー"];
   const cpuHand = hands[Math.floor(Math.random() * 3)];
