@@ -17,4 +17,4 @@ https://nozomioka12345-ctrl.github.io/my-first-page/
 - GitHub Pages
 
 ## 次にやりたいこと
-- 世界的に流行るゲームを作る
+- Steamでバカ売れさせる！
