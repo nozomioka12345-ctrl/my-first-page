@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
-<title>岡のページ</title>
+<title>のぞみのページ</title>
 <style>
 body { font-family: sans-serif; margin: 40px; background: #e8f7ee;}
 .card { background: white; padding: 20px; border-radius: 12px;}
@@ -10,7 +10,7 @@ body { font-family: sans-serif; margin: 40px; background: #e8f7ee;}
 </head>
 <body>
 <div class="card">
-<h1>こんにちは、岡です</h1>
+<h1>こんにちは、のぞみです！</h1>
 <p>大学生です。プログラミングを始めたばかりです。</p>
 <p>始めた理由：プログラミング関係の仕事してる社会人の人に出会い感化されました！</p>
 <h2>作りたいもの:世界的に流行るゲーム</h2>
@@ -42,17 +42,22 @@ document.getElementById("countButton").addEventListener("click", function() {
 </script>
 <h2>Day 3：じゃんけん</h2>
 <p id="jankenResult">グー・チョキ・パーのどれかを押してね</p>
+<p id="jankenScore">勝ち:0 / 負け:0
 <button onclick="playJanken('グー')">グー</button>
 <button onclick="playJanken('チョキ')">チョキ</button>
 <button onclick="playJanken('パー')">パー</button>
 
 <script>
-function playJanken(myHand) {
+  let winCount = 0;
+  let loseCount = 0;
+  let drawCount = 0;
+  function playJanken(myHand) {
   const hands = ["グー", "チョキ", "パー"];
   const cpuHand = hands[Math.floor(Math.random() * 3)];
   let result = "";
   if (myHand === cpuHand) {
     result = "あいこ";
+    drawCount = drawCount + 1;
   } else if (
     (myHand === "グー" && cpuHand === "チョキ") ||
     (myHand === "チョキ" && cpuHand === "パー") ||
