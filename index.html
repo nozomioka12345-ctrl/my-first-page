@@ -52,7 +52,7 @@ document.getElementById("countButton").addEventListener("click", function() {
 <button onclick="playJanken('グー')">グー</button>
 <button onclick="playJanken('チョキ')">チョキ</button>
 <button onclick="playJanken('パー')">パー</button>
- <br>
+<br>
 <button onclick="resetJanken()">リセット</button> 
 <script>
   let winCount = 0;
@@ -81,6 +81,15 @@ let drawCount = 0;
 document.getElementById("jankenScore").textContent =
     "勝ち：" + winCount + " / 負け：" + loseCount + " / あいこ：" + drawCount;
   }
+function resetJanken() {
+  winCount = 0;
+  loseCount = 0;
+  drawCount = 0;
+  document.getElementById("jankenResult").textContent =
+    "グー・チョキ・パーのどれかを押してね";
+  document.getElementById("jankenScore").textContent =
+    "勝ち：0 / 負け：0 / あいこ：0";
+}
 </script>
 </body>
 </html>
