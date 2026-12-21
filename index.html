@@ -82,7 +82,7 @@ let drawCount = 0;
 document.getElementById("jankenScore").textContent =
     "勝ち：" + winCount + " / lose：" + loseCount + " / あいこ：" + drawCount;
 if (winCount >= 3) {
-    document.getElementById("jankenChampion").textContent = "🏆 あなたの優勝！";
+    document.getElementById("jankenChampion").textContent = "You're the champion!!!🫶";
   } else if (loseCount >= 3) {
     document.getElementById("jankenChampion").textContent = "相手の優勝…リセットして再挑戦！";
   }
