@@ -81,6 +81,11 @@ let drawCount = 0;
     "あなた：" + myHand + " / 相手：" + cpuHand + " → " + result;
 document.getElementById("jankenScore").textContent =
     "勝ち：" + winCount + " / lose：" + loseCount + " / あいこ：" + drawCount;
+if (winCount >= 3) {
+    document.getElementById("jankenChampion").textContent = "🏆 あなたの優勝！";
+  } else if (loseCount >= 3) {
+    document.getElementById("jankenChampion").textContent = "相手の優勝…リセットして再挑戦！";
+  }
   }
 function resetJanken() {
   winCount = 0;
